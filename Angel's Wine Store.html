@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<!-- saved from url=(0078)file:///Users/angel/Downloads/angels_wine_store_complete/index.html#collection -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Angel's Wine Store</title>
+  <!-- Google Fonts -->
+  <link href="./Angel&#39;s Wine Store_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./Angel&#39;s Wine Store_files/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🍷 Angel's Wine Store</div>
+    <nav>
+      <ul>
+        <li><a href="file:///Users/angel/Downloads/angels_wine_store_complete/index.html#hero">Home</a></li>
+        <li><a href="file:///Users/angel/Downloads/angels_wine_store_complete/index.html#collection">Collection</a></li>
+        <li><a href="file:///Users/angel/Downloads/angels_wine_store_complete/index.html#about">About</a></li>
+        <li><a href="file:///Users/angel/Downloads/angels_wine_store_complete/index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <h1>Discover the Finest Wines</h1>
+    <p>Handpicked from the world’s best vineyards, served with elegance.</p>
+  </section>
+
+  <!-- Collection Section -->
+  <section id="collection">
+    <h2>Our Collection</h2>
+    <div class="gallery">
+      <div class="item"><img src="./Angel&#39;s Wine Store_files/images-16.jpeg" alt="Wine 1"><p>Classic Red Wine</p></div>
+      <div class="item"><img src="./Angel&#39;s Wine Store_files/images-17.jpeg" alt="Wine 2"><p>Vintage Selection</p></div>
+      <div class="item"><img src="./Angel&#39;s Wine Store_files/images-18.jpeg" alt="Wine 3"><p>Rosé Elegance</p></div>
+      <div class="item"><img src="./Angel&#39;s Wine Store_files/images-19.jpeg" alt="Wine 4"><p>Special Reserve</p></div>
+      <div class="item"><img src="./Angel&#39;s Wine Store_files/images-20.jpeg" alt="Wine 5"><p>Premium Dark</p></div>
+      <div class="item"><img src="./Angel&#39;s Wine Store_files/images-21.jpeg" alt="Wine 6"><p>Luxury Blend</p></div>
+      <div class="item"><img src="./Angel&#39;s Wine Store_files/images-22.jpeg" alt="Wine 7"><p>Exclusive Label</p></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At Angel's Wine Store, we are passionate about curating the most exquisite wines from around the world. Each bottle tells a story of tradition, culture, and craftsmanship.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@angelswinestore.com</p>
+    <p>Phone: +66 123 456 789</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Angel's Wine Store | All Rights Reserved</p>
+  </footer>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body></html>
